@@ -22,6 +22,14 @@ const projects = [
 		image: 'traindle.jpg'
 	},
 	{
+		name: 'Toronto360',
+		description: `Makes Toronto City Council's decisions easy to follow: every agenda item, how each councillor voted, and a map of the 25 wards.
+      A daily job pulls the City's open data voting records, 1,100+ agenda items and 46,000+ votes since 2022, and a self-hosted Qwen3.5-9B model on llama.cpp
+      categorizes, summarizes, and rates the importance of each item. You can also ask a question in plain English, and the LLM turns it into search filters.`,
+		tech: ['React', 'TypeScript', 'Node.js', 'Hono', 'PostgreSQL', 'llama.cpp', 'Docker', 'Tailwind'],
+		link: 'https://toronto360.talinya.ca'
+	},
+	{
 		name: 'Shortlisted',
 		description: `Scores how well a resume fits a job posting.
       A self-hosted Qwen3.6-35B model running on llama.cpp extracts structured data from both documents using JSON schema-constrained output.
